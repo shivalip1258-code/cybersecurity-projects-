@@ -1,15 +1,23 @@
-# Password Strength Checker
+# Beginner Cybersecurity Projects
 
-A beginner cybersecurity project in Python.
+This repository contains beginner cybersecurity projects developed in Python.
 
-## Features
-- Checks password length
-- Checks uppercase letters
-- Checks numbers
-- Checks special characters
+## Projects
 
-## Technologies
-- Python 3
+### Password Strength Checker
+Checks whether a password is weak, medium, or strong.
+
+### Caesar Cipher
+Encrypts text using Caesar Cipher.
+
+### SHA-256 Hash Generator
+Generates secure SHA-256 hashes.
+
+## Skills Demonstrated
+- Python Programming
+- Basic Cryptography
+- Password Security
+- Hash Functions
 
 ## Author
 Shivali Poddar
